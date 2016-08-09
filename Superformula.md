@@ -11,6 +11,9 @@ Cambiando los parámetros del interface se pueden obtener distintas curvas de va
 En el scketch disponemos de varios parametros:
 
 m .- Número de lados/vertices/curvas
+
 n1.-
+
 n2.-
+
 n3.-
